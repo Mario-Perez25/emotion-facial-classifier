@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+
+
+# Data
+/data/raw/
+*.csv
+
+
+# Models
+*.h5
+*.keras
+
+
+# Notebooks
+.ipynb_checkpoints/
+
+
+# OS
+.DS_Store
+Thumbs.db
